@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Runs With</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Runs With</span>
+      </div>
+      <span class="count" id="count" aria-live="polite">00 signals</span>
+    </header>
+
+    <main>
+      <section class="site" aria-label="Current page">
+        <img id="favicon" alt="" width="24" height="24">
+        <div class="site-copy">
+          <div class="hostname" id="hostname">Current page</div>
+          <div class="status" id="status" aria-live="polite">Scanning…</div>
+        </div>
+      </section>
+      <div id="results" class="results" role="list"></div>
+      <div id="empty" class="empty" hidden>
+        <div class="empty-icon" aria-hidden="true">—</div>
+        <strong>No technologies found</strong>
+        <span>The page may hide its implementation details, or it may still be loading.</span>
+        <button id="rescan" type="button">Scan again</button>
+      </div>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
